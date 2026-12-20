@@ -6,7 +6,7 @@ Design non-interactive JSON command-line tools with exit codes and dry-run for *
 
 This is a skill (guidance + review checklists), not a CLI binary and not a framework.
 
-[![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](LICENSE)
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MITNC--1.0-red.svg)](LICENSE)
 [![skills.sh](https://skills.sh/b/x0c/agent-friendly-cli-skill)](https://skills.sh/x0c/agent-friendly-cli-skill)
 [![Claude Code](https://img.shields.io/badge/Claude%20Code-Skill-5A67D8?logo=anthropic&logoColor=white)](https://claude.ai/code)
 [![Codex CLI](https://img.shields.io/badge/Codex%20CLI-Skill-10A37F?logo=openai&logo=github)](https://github.com/openai/codex)
@@ -73,7 +73,7 @@ If you run multiple AI coding agents daily, check out the rest of the local-firs
 
 ### License
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
 
 ---
 
@@ -137,4 +137,4 @@ npx skills add x0c/agent-friendly-cli-skill -g
 
 ### 许可证
 
-[MIT](LICENSE)
+[MITNC-1.0](LICENSE)
