@@ -2,6 +2,10 @@
 
 # agent-friendly-cli
 
+<!-- no-claude-badge:start -->
+[![Anthropic Claude: Prohibited](https://img.shields.io/badge/Anthropic_Claude-Prohibited-dc2626.svg)](./LICENSE)
+<!-- no-claude-badge:end -->
+
 Design non-interactive JSON command-line tools with exit codes and dry-run for **Claude Code**, **Codex**, and AI agents without hanging on `[y/N]` prompts — while staying human-friendly.
 
 This is a skill (guidance + review checklists), not a CLI binary and not a framework.
